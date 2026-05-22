@@ -1,0 +1,434 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &4286492775636784676
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3211333666086831108}
+  - component: {fileID: 2885351255805692541}
+  m_Layer: 0
+  m_Name: Dialog
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3211333666086831108
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4286492775636784676}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.2626747, y: -5.227673, z: -0.01987374}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2885351255805692541
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 4286492775636784676}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7a4293e6859c1174b9909847b393ca62, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  Character: []
+  dialogInfoList:
+  - infos: []
+  - infos:
+    - name: "\u8521\u8944"
+      content: "\u6D1B\u9633\u6C5F\u6E21\u53E3\u4EBA\u6D41\u60F6\u6025\uFF0C\u683C\u5916\u60F9\u773C"
+      audios:
+      - {fileID: 8300000, guid: 6bde43220eaf8b34f8fd5e02d18e9f62, type: 3}
+      - {fileID: 8300000, guid: dfb57750241d62148a6d5606104ca9c7, type: 3}
+    - name: "\u968F\u4ECE\u5B98\u5458"
+      content: "\u6B64\u6C5F\u662F\u6CC9\u5DDE\u54BD\u5589\uFF0C\u767E\u59D3\u5546\u8D29\u9760\u6E21\u8239\u6E21\u6C5F"
+      audios:
+      - {fileID: 8300000, guid: e1bc4d80d24fd4b4f85773879979105f, type: 3}
+      - {fileID: 8300000, guid: fd06e5ba1da89be438e2109ce19ba4e4, type: 3}
+      - {fileID: 8300000, guid: fb6cdf553871592468a6532a55603219, type: 3}
+  - infos:
+    - name: "\u8521\u8944"
+      content: "\u8001\u4E08\uFF0C\u6B64\u6C5F\u600E\u4F1A\u7A81\u53D1\u8FD9\u822C\u9669\u60C5\uFF1F\u6E21\u8239\u6253\u7FFB\u7ADF\u662F\u5E38\u4E8B\uFF1F"
+      audios:
+      - {fileID: 8300000, guid: 8b0b15ac44cfc7247a908e6ac800c95e, type: 3}
+      - {fileID: 8300000, guid: dbaf612656a6d254e86c8f649e999447, type: 3}
+    - name: "\u6E14\u592B"
+      content: "\u56DE\u5927\u4EBA\uFF01\u4ECA\u65E5\u7B97\u5C0F\u98CE\u4E86\uFF0C\u6C5F\u5E95\u6697\u6D8C\u6781\u591A\uFF0C\u4E00\u9635\u98CE\u5C31\u53EF\u80FD\u6380\u7FFB\u6E21\u8239\uFF0C\u8FD9\u822C\u5931\u4E8B\u6BCF\u6708\u90FD\u6709\u4E00\u4E24\u56DE\uFF0C\u8F7B\u5219\u8D27\u6C89\uFF0C\u91CD\u5219\u4EBA\u4EA1\u554A\uFF01"
+      audios:
+      - {fileID: 8300000, guid: 39f196e8724c13346a7a34a3dcdd8ad0, type: 3}
+      - {fileID: 8300000, guid: 5bdf04525c32816489f4a934cf3b2afd, type: 3}
+      - {fileID: 8300000, guid: e9ad4a555bee0c347a0a99aacf6a4edc, type: 3}
+      - {fileID: 8300000, guid: ceaa05f146a78bc42b01e3fee2a41c4f, type: 3}
+      - {fileID: 8300000, guid: e57d28224e401db46b2fb930ef72258c, type: 3}
+      - {fileID: 8300000, guid: 607053edfdfb793479db101cf4fc1302, type: 3}
+      - {fileID: 8300000, guid: 59c5e0db422fbba45b642338b0e9cb0c, type: 3}
+    - name: "\u8521\u8944"
+      content: "\u901F\u7EC4\u7EC7\u4E61\u52C7\u65BD\u6551\uFF0C\u8BB0\u4E0B\u6765\uFF0C\u6B64\u5904\u6E21\u9669\u81F3\u6781\uFF0C\u767E\u59D3\u5F80\u6765\u65E0\u5B89\u3002"
+      audios:
+      - {fileID: 8300000, guid: 1591f1b864d4fbc47b63efad6096ddf9, type: 3}
+      - {fileID: 8300000, guid: 5cb34ab13b8f0d54b92ca842cb720da7, type: 3}
+      - {fileID: 8300000, guid: 83d735f134fae8a408200ea104418873, type: 3}
+  - infos: []
+  - infos:
+    - name: "\u8521\u8944"
+      content: "\u542C\u95FB\u8FD1\u65E5\u6E21\u53E3\u9648\u60C5\u9887\u591A\uFF0C\u8BE6\u60C5\u5982\u4F55\uFF1F"
+      audios:
+      - {fileID: 8300000, guid: 7092da7b8879a7f45ae7a38bd57b5617, type: 3}
+      - {fileID: 8300000, guid: 76c724edb0957e74aadd335ad7d967b9, type: 3}
+    - name: "\u8001\u540F\uFF08\u6447\u5934\uFF09"
+      content: "\u5931\u4E8B\u9891\u53D1\uFF0C\u4E61\u7EC5\u66FE\u60F3\u4FEE\u6865\uFF0C\u56E0\u6C5F\u5E95\u8F6F\u6DE4\u3001\u65E0\u5B98\u5E9C\u7275\u5934\uFF0C\u6B64\u4E8B\u4FBF\u6401\u7F6E"
+      audios:
+      - {fileID: 8300000, guid: 7d4a51b4475c88d45b4607bdedf54a52, type: 3}
+      - {fileID: 8300000, guid: 568e87a51282e254fb1689414fc2b956, type: 3}
+      - {fileID: 8300000, guid: 6dd5cacad2aed6c4e8583e07fd6c01fb, type: 3}
+      - {fileID: 8300000, guid: 815cbc2e07cd5e344b002b3fa125b2f7, type: 3}
+      - {fileID: 8300000, guid: 356056e0c3cbdbb408a2ad13f138b2cc, type: 3}
+  - infos: []
+  - infos:
+    - name: "\u8521\u8944"
+      content: "\u6211\u79BB\u4EFB\u540E\uFF0C\u6D1B\u9633\u6C5F\u6E21\u53E3\u5217\u4E3A\u9996\u8981\uFF0C\u6C5B\u671F\u7EC4\u7EC7\u65BD\u6551\u3001\u540C\u65F6\u6536\u96C6\u6C11\u95F4\u4FEE\u6865\u5EFA\u8BAE\uFF1B"
+      audios:
+      - {fileID: 8300000, guid: aec35f1e8ede6ae4faa679b0def78f14, type: 3}
+      - {fileID: 8300000, guid: cc4c1361f47a4c849b1c45a572c06372, type: 3}
+      - {fileID: 8300000, guid: 70c4195b15fcf71478bceee7b045da1d, type: 3}
+      - {fileID: 8300000, guid: 08fb2616b78af174d92450795e02f82c, type: 3}
+    - name: "\u901A\u5224\uFF08\u62F1\u624B\uFF09"
+      content: "\u5927\u4EBA\u653E\u5FC3\uFF0C\u5C5E\u4E0B\u5B9A\u5F53\u7167\u529E\uFF01"
+      audios:
+      - {fileID: 8300000, guid: 6ccc50571a22fb3408c80e1aca837149, type: 3}
+      - {fileID: 8300000, guid: 5e8e16f9b2c905541acd676b8c9b330f, type: 3}
+  - infos: []
+  - infos:
+    - name: "\u8521\u8944"
+      content: "\u79BB\u4EFB\u4E24\u8F7D\uFF0C\u4ECA\u65E5\u590D\u4EFB\u6CC9\u5DDE\uFF0C\u9996\u8981\u95EE\u6D1B\u9633\u6C5F\u6E21\u53E3\u8FD1\u51B5\uFF0C\u5F53\u5E74\u6240\u6258\u4F60\u53EF\u6709\u7559\u610F\uFF1F"
+      audios:
+      - {fileID: 8300000, guid: d05cf19a7017f2a4cab5ba5041001a7b, type: 3}
+      - {fileID: 8300000, guid: cda29eb900fec454587eb851b9b926b9, type: 3}
+      - {fileID: 8300000, guid: 2f5f8e4def793554c83d31c106883375, type: 3}
+      - {fileID: 8300000, guid: da68da31365c3d941a8f46283a9d9dad, type: 3}
+    - name: "\u901A\u5224"
+      content: "\"\u56DE\u5927\u4EBA\uFF01\u5C5E\u4E0B\u672A\u6562\u61C8\u6020\uFF0C\u6C5B\u671F\u7EC4\u7EC7\u65BD\u6551\u3001\u6536\u96C6\u4FEE\u6865\u5EFA\u8BAE\uFF0C\u552F\u6C5F\u5E95\u8F6F\u6DE4\u672A\u89E3\uFF0C\u5931\u4E8B\u4ECD\u6709\uFF0C\u8FD9\u662F\u5377\u5B97\u4E0E\u5EFA\u8A00\u3002"
+      audios:
+      - {fileID: 8300000, guid: 74a339439bef9c3478e69b17ae1f81b6, type: 3}
+      - {fileID: 8300000, guid: 63521e7e1c83def458c853bbcfaa0f81, type: 3}
+      - {fileID: 8300000, guid: ae77ee36201c62e45920716358f0834e, type: 3}
+      - {fileID: 8300000, guid: c6ce3af1d2bf34b4185532ab6fb863cd, type: 3}
+      - {fileID: 8300000, guid: 6f02e5db9fff2944ea642cbedad3e220, type: 3}
+      - {fileID: 8300000, guid: b6ee781ed5b07804eb79734037aac81b, type: 3}
+    - name: "\u5267\u60C5"
+      content: "\u8521\u8944\u63A5\u8FC7\u5377\u5B97\uFF0C\u5FEB\u901F\u7FFB\u9605\uFF0C\u795E\u8272\u6108\u53D1\u51DD\u91CD\uFF0C\u6307\u5C16\u629A\u8FC7\u5377\u5B97\u4E0A\u201C\u6E21\u8239\u5931\u4E8B\u201D\u201C\u767E\u59D3\u6EBA\u4EA1\u201D\u7B49\u8BB0\u8F7D"
+      audios: []
+    - name: "\u8521\u8944\uFF08\u575A\u5B9A\uFF09"
+      content: "\uFF08\u6C89\u58F0\uFF09\u5F53\u5E74\u6211\u7ACB\u8A93\u5FC5\u89E3\u6B64\u60A3\uFF0C\u4ECA\u65E5\u590D\u4EFB\uFF0C\u4FBF\u662F\u8DF5\u8BFA\u3002"
+      audios:
+      - {fileID: 8300000, guid: a1e61b4c719ea4c4191f9999f4758f46, type: 3}
+      - {fileID: 8300000, guid: 0216f7af1fe0f864ebd7a2dc7cc44ca3, type: 3}
+    - name: "\u901A\u5224\uFF08\u62F1\u624B\uFF09"
+      content: "\u5927\u4EBA\u4E3A\u6C11\u4E4B\u5FC3\uFF0C\u5C5E\u4E0B\u656C\u4F69\uFF01\u5E9C\u8859\u5DE5\u5320\u3001\u6C11\u592B\u7686\u5DF2\u5F85\u547D\uFF0C\u613F\u542C\u5927\u4EBA\u5DEE\u9063\uFF01"
+      audios:
+      - {fileID: 8300000, guid: a38ab6c3d3c9cfd4780140a6141cd865, type: 3}
+      - {fileID: 8300000, guid: 51bc07a54bf14364e856aff8b1c16da2, type: 3}
+      - {fileID: 8300000, guid: 23aebf2ba615fd44195b7262fbf04112, type: 3}
+      - {fileID: 8300000, guid: d120ca48b14fa2a48be883fcb679faa8, type: 3}
+  - infos:
+    - name: "\u5E74\u8F7B\u5DE5\u5320\u7532"
+      content: "\u4E0D\u597D\uFF01\u6869\u6B6A\u4E86\uFF01\u6D77\u6C34\u8981\u51B2\u8FDB\u6765\u4E86\uFF01"
+      audios:
+      - {fileID: 8300000, guid: 606f52ef3f20a5148b97c6826506528a, type: 3}
+      - {fileID: 8300000, guid: e62e84d3b8801cc4bb40de4a3a658a3c, type: 3}
+    - name: "\u5E74\u8F7B\u5DE5\u5320\u4E59"
+      content: "\u8FD9\u6697\u6D41\u6BD4\u9884\u60F3\u7684\u66F4\u6025\uFF0C\u6869\u5B50\u6839\u672C\u7ACB\u4E0D\u4F4F\uFF01"
+      audios:
+      - {fileID: 8300000, guid: c44a62d0bb157874fb20c30f8062d20b, type: 3}
+      - {fileID: 8300000, guid: 6427c36ad1b74164292cd0a1d9ce4095, type: 3}
+    - name: "\u8521\u8944\uFF08\u611F\u53F9\uFF09"
+      content: "\u6C5F\u5E95\u8F6F\u6DE4\u65E0\u786C\u57FA\uFF0C\u6253\u6869\u7ACB\u58A9\u7ADF\u5982\u6B64\u8270\u96BE\uFF01"
+      audios:
+      - {fileID: 8300000, guid: ebf866c5af771094bb923d1bd08d5b1a, type: 3}
+      - {fileID: 8300000, guid: 21596b02a4e165a4099a0eb249d1d572, type: 3}
+    - name: "\u8521\u8944\uFF08\u575A\u5B9A\uFF09"
+      content: "\u4F60\u7B49\u968F\u6211\u524D\u5F80\u8425\u9020\u8425\uFF0C\u4E0E\u8BF8\u5320\u5E08\u3001\u540F\u5458\u5171\u8BAE\u4FEE\u6865\u4E4B\u7B56\uFF0C\u7B79\u8C0B\u7269\u6599\u4E0E\u5DE5\u5E8F\u3002"
+      audios:
+      - {fileID: 8300000, guid: 20510bbc52a9a4b45a4b4cade74b4e17, type: 3}
+      - {fileID: 8300000, guid: d4edbe975b9d42d4fbeb47c1a67c9ba4, type: 3}
+      - {fileID: 8300000, guid: e9aeec5c57adb144fb08acf15554c680, type: 3}
+  - infos: []
+  - infos:
+    - name: "\u4F17\u5DE5\u5320"
+      content: "\uFF08\u8BA8\u8BBA\u6FC0\u70C8\uFF09"
+      audios:
+      - {fileID: 8300000, guid: 15b2ea25ea8b569459afc7888d9b9305, type: 3}
+    - name: "\u8001\u5320\u5E08\uFF08\u8C08\u8BBA\uFF09"
+      content: "\u65E2\u7136\u627E\u4E0D\u5230\u786C\u57FA\uFF0C\u4FBF\u9020\u786C\u57FA\uFF01\u5411\u6C5F\u5E95\u5BC6\u96C6\u629B\u77F3\uFF0C\u77F3\u5934\u53E0\u6210\u6574\u4F53\u77F3\u7B4F\uFF0C\u6DE4\u6CE5\u6258\u4F4F\u6574\u7B4F\u4FBF\u4E0D\u4F1A\u6C89\uFF0C\u7A33\u8FC7\u5355\u6253\u6869\u7A33\u767E\u500D\uFF01"
+      audios:
+      - {fileID: 8300000, guid: 9ca24e051eac22e41bd81619c39e2aed, type: 3}
+      - {fileID: 8300000, guid: 1c0a8676196a3ea4e84c510947887d3e, type: 3}
+      - {fileID: 8300000, guid: 56d297da5436ec54683fd056bb4a37e2, type: 3}
+      - {fileID: 8300000, guid: 38d6f1bcfa11d924aad2c0eab98f6990, type: 3}
+      - {fileID: 8300000, guid: 7ee11dcdfd5e307449f8dcf6248b23a4, type: 3}
+      - {fileID: 8300000, guid: 416e02f43e4981347880c4682b085d8f, type: 3}
+    - name: "\u8521\u8944\uFF08\u8BA4\u540C\uFF09"
+      content: "\u5999\u54C9\uFF01\u4EE5\u6574\u4F53\u4EE3\u5355\u4F53\uFF0C\u5206\u6563\u538B\u529B\uFF0C\u6B63\u5408\u6B64\u6C5F\u8F6F\u6DE4\u4E4B\u5883\uFF01"
+      audios:
+      - {fileID: 8300000, guid: e433a0740649dfb419c1c5a3fb970a54, type: 3}
+      - {fileID: 8300000, guid: 7105fb29c4a18134f9eab82e7db81432, type: 3}
+      - {fileID: 8300000, guid: e6852afc7bb420640a968c31f3789a7e, type: 3}
+  - infos:
+    - name: "\u8521\u8944\uFF08\u53F9\u6C14\uFF09"
+      content: "\u9648\u5320\u5E08\uFF0C\u629B\u77F3\u56FA\u57FA\u3001\u7ACB\u65B9\u5F62\u6865\u58A9\uFF0C\u624D\u4E09\u5929\u5C31\u6210\u8FD9\u822C\u6A21\u6837\u3002"
+      audios:
+      - {fileID: 8300000, guid: 535ce89cc07fb5144be8953254b20d59, type: 3}
+      - {fileID: 8300000, guid: 06dc65dfbf2d3f645b41a399ab356f0e, type: 3}
+      - {fileID: 8300000, guid: ba73f68ff16307c45814890f6a94b420, type: 3}
+    - name: "\u8001\u5320\u5E08\uFF08\u575A\u5B9A\uFF09"
+      content: "\u5927\u4EBA\uFF0C\u975E\u77F3\u6599\u4E0D\u7262\uFF0C\u662F\u6C5F\u6F6E\u592A\u51F6\uFF01\u65B9\u5F62\u58A9\u68F1\u89D2\u8FCE\u6D6A\uFF0C\u6F6E\u6C34\u51B2\u51FB\u529B\u5168\u649E\u77F3\u9762\uFF0C\u58A9\u8EAB\u53D7\u529B\u8FC7\u731B\u3002"
+      audios:
+      - {fileID: 8300000, guid: 5f6aa17bc55162f41a456c6fd86d388f, type: 3}
+      - {fileID: 8300000, guid: a9c6b8c5eee9fdb40ae51b416c2f78a2, type: 3}
+      - {fileID: 8300000, guid: 6f48041aad422b647a99ed8d566e7429, type: 3}
+      - {fileID: 8300000, guid: f93cd4e04a3ae484f9a372b213128950, type: 3}
+      - {fileID: 8300000, guid: 443979ffae770df4fb1e8a0187336ac2, type: 3}
+    - name: "\u8521\u8944\uFF08\u7591\u60D1\uFF09"
+      content: "\u90A3\u629B\u77F3\uFF1F\u6211\u547D\u4EBA\u6C89\u5343\u65A4\u5757\u77F3\u57AB\u57FA\uFF0C\u4E3A\u4F55\u4ECD\u4E0D\u7A33\uFF1F"
+      audios:
+      - {fileID: 8300000, guid: 19c56d824f59a274d99347b5cc97ed99, type: 3}
+      - {fileID: 8300000, guid: b2bd9d3ad9b81a34aa669cecf29f9fa4, type: 3}
+    - name: "\u8001\u5320\u5E08\uFF08\u5934\u75BC\uFF09"
+      content: "\u6C34\u4E0B\u6697\u6D41\u6E4D\u6025\uFF0C\u65B9\u5F62\u58A9\u6321\u6C34\u903C\u6025\u6D6A\u5934\uFF0C\u629B\u77F3\u7ECF\u4E0D\u4F4F\u51B2\u5237\uFF0C\u6C99\u77F3\u638F\u7A7A\u3001\u77F3\u5757\u79FB\u4F4D\uFF0C\u58A9\u57FA\u4E00\u677E\uFF0C\u77F3\u58A9\u96BE\u7ACB\u3002"
+      audios:
+      - {fileID: 8300000, guid: d2dd926b3220ca344bd45dbe18d7aef5, type: 3}
+      - {fileID: 8300000, guid: 1b9fd2e6a32e75543bbfb0143f3e664e, type: 3}
+      - {fileID: 8300000, guid: ca2189681d660b343b1638d22ad1a51f, type: 3}
+      - {fileID: 8300000, guid: b1b562997da799b44ab0840d7b8b35e6, type: 3}
+      - {fileID: 8300000, guid: 6e6fecd075a9441469be722cae97a180, type: 3}
+      - {fileID: 8300000, guid: c478678008e9d1541a53fb1f8cd77c7f, type: 3}
+    - name: "\u8521\u8944\uFF08\u611F\u53F9\uFF09"
+      content: "\u65B9\u5F62\u58A9\u963B\u6C34\u589E\u529B\u3001\u629B\u77F3\u6613\u88AB\u51B2\u79FB\uFF0C\u8FD9\u4E24\u5927\u5F0A\u7AEF\uFF0C\u7ADF\u662F\u81F4\u547D\u8981\u5BB3\uFF1F"
+      audios:
+      - {fileID: 8300000, guid: 3db4f0a6afdd07245a0fc811f3a3836e, type: 3}
+      - {fileID: 8300000, guid: 816820c9e13e4c948912367aee8f0c25, type: 3}
+      - {fileID: 8300000, guid: d872b435e101b924f825bae4fc0a878a, type: 3}
+    - name: "\u8521\u8944\uFF08\u575A\u5B9A\uFF09"
+      content: "\u6865\u5FC5\u987B\u6210\uFF0C\u53EA\u662F\u8FD9\u6761\u8DEF\uFF0C\u8D70\u4E0D\u901A\u4E86\u3002"
+      audios:
+      - {fileID: 8300000, guid: cbbd42f077c7a5f4a9a98acf6244404f, type: 3}
+      - {fileID: 8300000, guid: b93db9d0fb8d9384a948050af4ce9883, type: 3}
+  - infos:
+    - name: "\u8521\u8944"
+      content: "\u8001\u4E08\uFF0C\u4ECA\u65E5\u98CE\u5E73\u6F6E\u7F13\uFF0C\u52B3\u4F5C\u8FD8\u7B97\u8F7B\u677E\u5427\uFF1F"
+      audios:
+      - {fileID: 8300000, guid: 4a471029858243d4f8fb4167d59ea246, type: 3}
+      - {fileID: 8300000, guid: f79fd0ed9fd6e614ab39fd28a7408332, type: 3}
+    - name: "\u86CE\u6237"
+      content: "\u591A\u8C22\u5927\u4EBA\u5173\u5FC3\uFF01\u8FD8\u7B97\u987A\u5F53\uFF0C\u5C31\u662F\u8FD9\u6C5F\u6D6A\u8BF4\u53D8\u5C31\u53D8\uFF0C\u603B\u5F97\u63D0\u7740\u5FC3\u3002"
+      audios:
+      - {fileID: 8300000, guid: d1dae50b5c134204a983eed1975a8b38, type: 3}
+      - {fileID: 8300000, guid: e63dad0954d661c4cb37cefa7111c1e0, type: 3}
+      - {fileID: 8300000, guid: 766887b44f1bcb449b61f69839a066c4, type: 3}
+      - {fileID: 8300000, guid: 3527d70777b84ad49a6fc0fcccb073e4, type: 3}
+    - name: "\u5267\u60C5"
+      content: "\uFF08\u8521\u8944\u6765\u5230\u86CE\u6EE9\u6563\u5FC3\uFF09"
+      audios: []
+  - infos:
+    - name: "\u8521\u8944\uFF08\u7591\u60D1\uFF09"
+      content: "\uFF08\u6307\u7740\u7901\u77F3\u4E0A\u7684\u7261\u86CE\uFF09\u6211\u770B\u8FD9\u5C0F\u5C0F\u7261\u86CE\uFF0C\u7262\u7262\u957F\u5728\u77F3\u4E0A\uFF0C\u518D\u5927\u7684\u6D6A\u4E5F\u51B2\u4E0D\u4E0B\u6765\uFF1F"
+      audios:
+      - {fileID: 8300000, guid: 55092540eae9522499c0ae20923a20b9, type: 3}
+      - {fileID: 8300000, guid: fcbb671b4d3652747abf24a6ec8c5386, type: 3}
+    - name: "\u86CE\u6237"
+      content: "\u662F\u554A\u5927\u4EBA\uFF01\u7261\u86CE\u7C98\u77F3\u6BD4\u80F6\u8FD8\u7262\uFF0C\u6210\u7247\u957F\u8D77\u6765\uFF0C\u8FDE\u77F3\u7F1D\u90FD\u80FD\u9501\u6B7B\u3002"
+      audios:
+      - {fileID: 8300000, guid: 914d006b87ceb7c46bc3c894f93ecfa5, type: 3}
+      - {fileID: 8300000, guid: a843d379ca83daa449321fd5d0f6f153, type: 3}
+      - {fileID: 8300000, guid: 7d05c94e022f2c94cb922d9afb79096b, type: 3}
+      - {fileID: 8300000, guid: 03c2f997e626ad842931ff1bc9a3c3c0, type: 3}
+    - name: "\u8521\u8944\uFF08\u60CA\u89C9\uFF09"
+      content: "(\u8521\u8944\u5185\u5FC3)\u55EF\u3002\u3002\u3002\u8FDE\u77F3\u7F1D\u90FD\u80FD\u9501\u6B7B\uFF0C\u8FD9\u597D\u50CF\u662F\u4E2A\u597D\u6CD5\u5B50\uFF1F\uFF01"
+      audios:
+      - {fileID: 8300000, guid: 81f2c9a80db053b41945829c7ca32162, type: 3}
+      - {fileID: 8300000, guid: b4ae8602beb266845b1bd9c78167e1f8, type: 3}
+    - name: "\u5267\u60C5"
+      content: "\uFF08\u5FFD\u7136\u4E00\u9635\u6025\u6D6A\u6251\u4E0A\u5CB8\uFF0C\u5377\u8D70\u86CE\u6237\u811A\u8FB9\u7684\u86CE\u7B50\uFF0C\u7261\u86CE\u6492\u4E86\u4E00\u5730\u3002\uFF09"
+      audios: []
+    - name: "\u86CE\u6237\uFF08\u60CA\u6050\uFF09"
+      content: "\u54CE\u5440\uFF01\u6211\u7684\u7B50\uFF01"
+      audios:
+      - {fileID: 8300000, guid: 3b171c133d2f4a648a2b71cf8502052d, type: 3}
+    - name: "\u8521\u8944\uFF08\u575A\u5B9A\uFF09"
+      content: "\uFF08\u5FEB\u6B65\u4E0A\u524D\u62C9\u4F4F\u86CE\u7B50\uFF0C\u5F2F\u8170\u5E2E\u5FD9\u6361\u62FE\uFF09\u8001\u4E08\u522B\u6025\uFF0C\u6211\u5E2E\u60A8\u6361\u56DE\u6765\u3002"
+      audios:
+      - {fileID: 8300000, guid: 38e34b4869efe254f8433bf4e3519671, type: 3}
+      - {fileID: 8300000, guid: 906c0787df7c6ca4ba386d22b8999cf0, type: 3}
+  - infos:
+    - name: "\u8521\u8944"
+      content: "\u6E38\u620F\u5931\u8D25\uFF0C\u91CD\u65B0\u5F00\u59CB\u5427\uFF01"
+      audios: []
+  - infos:
+    - name: "\u86CE\u6237\uFF08\u611F\u6FC0\uFF09"
+      content: "\u591A\u8C22\u5927\u4EBA\uFF01\u591A\u8C22\u5927\u4EBA\uFF01"
+      audios:
+      - {fileID: 8300000, guid: 038984ee90efe664ba9cbe963080e957, type: 3}
+      - {fileID: 8300000, guid: a14aba04030b4b141bf337a3e9097854, type: 3}
+    - name: "\u8521\u8944\uFF08\u5927\u7B11\uFF09"
+      content: "\u54C8\u54C8\u54C8\uFF0C\u8BE5\u8C22\u7684\uFF0C\u662F\u8001\u592B\u624D\u5BF9\uFF01"
+      audios:
+      - {fileID: 8300000, guid: 6c07697d50e7aab49ac1c7006e858ba5, type: 3}
+    - name: "\u86CE\u6237"
+      content: "\u5927\u4EBA\u6B64\u8A00\u4F55\u610F\uFF1F"
+      audios:
+      - {fileID: 8300000, guid: dcf80024343efdd4a8b4a7a9c092d983, type: 3}
+    - name: "\u5267\u60C5"
+      content: "\uFF08\u8521\u8944\u62F1\u624B\uFF0C\u5FEB\u6B65\u79BB\u53BB\uFF09"
+      audios: []
+  - infos:
+    - name: "\u8521\u8944"
+      content: "\u629B\u77F3\u6613\u79FB\u201D \u4E4B\u56F0\uFF0C\u7EA6\u83AB\u6709\u89E3\u4E86\uFF01\u4F59\u4E0B\u552F
+        \u201C\u65B9\u58A9\u963B\u6C34\u589E\u529B\u201D \u8FD9\u4E00\u5F0A\u77E3\u3002"
+      audios: []
+  - infos:
+    - name: "\u8521\u8944\uFF08\u7D27\u5F20\uFF09"
+      content: "\u8001\u4E08\u5F53\u5FC3\uFF01\u5927\u6D6A\u8981\u6380\u7FFB\u6E14\u8239\u4E86\uFF01"
+      audios:
+      - {fileID: 8300000, guid: 0c6ec6f6e9403df41b304c1d4ca0bb1a, type: 3}
+      - {fileID: 8300000, guid: 8f43949499a3c114e8c48cfe42d32398, type: 3}
+    - name: "\u8001\u6E14\u592B"
+      content: "\u5927\u4EBA\u5BBD\u5FC3\uFF0C\u6CA1\u4E8B\u7684\uFF0C\u7FFB\u4E0D\u4E86\u3002"
+      audios:
+      - {fileID: 8300000, guid: 0a5b834b75f53a74e8006d3bc8fcd954, type: 3}
+  - infos:
+    - name: "\u8521\u8944\uFF08\u7591\u60D1\uFF09"
+      content: "\u6D6A\u52BF\u5982\u6B64\u51F6\u731B\uFF0C\u8FD9\u5C0F\u8239\u600E\u4F1A\u65E0\u788D\uFF1F"
+      audios:
+      - {fileID: 8300000, guid: 75eefe3bad6d71446898dab3ba13d812, type: 3}
+      - {fileID: 8300000, guid: 03f81aa8890336a48b0cf2c2d1963c22, type: 3}
+    - name: "\u8001\u6E14\u592B"
+      content: "\uFF08\u6307\u4E86\u6307\u5C16\u5C16\u7684\u8239\u5934\uFF09\u60A8\u770B\u6211\u8FD9\u8239\uFF0C\u524D\u5934\u5C16\u3001\u8EAB\u5B50\u7A84\uFF0C\u6D6A\u6253\u8FC7\u6765\uFF0C\u5C16\u5934\u4E00\u5288\u5C31\u628A\u6C34\u52BF\u5378\u5F00\u4E86\uFF0C\u53EA\u987A\u7740\u6D6A\u8D70\uFF0C\u4E0D\u8DDF\u6D6A\u786C\u9876\uFF0C\u81EA\u7136\u5B89\u7A33\u3002"
+      audios:
+      - {fileID: 8300000, guid: f808b51703eeeee4dbc90bcc4abdf793, type: 3}
+      - {fileID: 8300000, guid: 207066c314310724c86db0eab3d0a035, type: 3}
+      - {fileID: 8300000, guid: 1818bb731f8f90348901dea6372dc69f, type: 3}
+      - {fileID: 8300000, guid: 2e62d2377e988a549872d31754c757fa, type: 3}
+      - {fileID: 8300000, guid: 430e21fdb2a0e444b8f49ee6e685f727, type: 3}
+      - {fileID: 8300000, guid: de377600ec7a8944db9a65e202467a66, type: 3}
+  - infos:
+    - name: "\u8521\u8944\uFF08\u7591\u60D1\uFF09"
+      content: "\u786E\u5B9E\u5982\u6B64\uFF01\u90A3\u4E48\u6865\u58A9\u53EF\u4EFF\u821F\u5F62\uFF0C\u8FCE\u6F6E\u5206\u6C34\uFF0C\u4FBF\u80FD\u5316\u89E3\u51B2\u529B\uFF1F"
+      audios:
+      - {fileID: 8300000, guid: 626ccccf3192c764793f586631f7c764, type: 3}
+    - name: "\u8521\u8944\uFF08\u60CA\u89C9\uFF09"
+      content: "\u821F\u5F62\u6865\u58A9\u5206\u6C34\u51CF\u963B\uFF0C\u7261\u86CE\u7C98\u77F3\u56FA\u57FA\uFF0C\u4E00\u67D4\u4E00\u521A\uFF0C\u6B63\u662F\u4FEE\u6865\u7684\u7EDD\u4F73\u4E4B\u6CD5\uFF01"
+      audios:
+      - {fileID: 8300000, guid: e795da5d6f42a194cbc17fc992e5eaad, type: 3}
+      - {fileID: 8300000, guid: 8f56ea5d4f51e6449844de98354afc75, type: 3}
+      - {fileID: 8300000, guid: 35ee438903bb9f94982c745e0cb4e678, type: 3}
+      - {fileID: 8300000, guid: f0f54302bb61a1f47bc5225f5be67542, type: 3}
+      - {fileID: 8300000, guid: 7d74377a2ccfb0f43a66363de68651e3, type: 3}
+    - name: "\u5267\u60C5"
+      content: "\uFF08\u8521\u8944\u5306\u5FD9\u8D76\u56DE\u65BD\u5DE5\u5730\uFF09"
+      audios: []
+  - infos:
+    - name: "\u8521\u8944\uFF08\u7591\u60D1\uFF09"
+      content: "\u6865\u58A9\u4E4B\u6CD5\u5DF2\u5B9A\uFF0C\u53EF\u5343\u65A4\u77F3\u6881\u600E\u8FD0\u81F3\u6C5F\u5FC3\u3001\u67B6\u4E8E\u6865\u58A9\uFF1F"
+      audios:
+      - {fileID: 8300000, guid: 5b7f452b79c9c9c449cd52439f4ffbe6, type: 3}
+      - {fileID: 8300000, guid: 0fad1faafa821a04f83ef6144545c784, type: 3}
+      - {fileID: 8300000, guid: 99ad934003c2d7f45a1ae7293ac8ecc1, type: 3}
+    - name: "\u8001\u5320\u5E08\uFF08\u5934\u75BC\uFF09"
+      content: "\u6C5F\u6D6A\u6E4D\u6025\uFF0C\u4EBA\u529B\u62AC\u8FD0\u4E0D\u53EF\u884C\uFF0C\u77F3\u6881\u5343\u65A4\u91CD\uFF0C\u8239\u8F7D\u4EA6\u6613\u88AB\u6D6A\u6253\u7FFB\uFF01"
+      audios:
+      - {fileID: 8300000, guid: af35bfa36c320dd4aa26852709be427d, type: 3}
+      - {fileID: 8300000, guid: 37c3d70bae7f80447a4cc510caddc6ff, type: 3}
+      - {fileID: 8300000, guid: 2374237aaa9b2504ab0b61bf671dfb98, type: 3}
+      - {fileID: 8300000, guid: c370b8b410c55ec43bae12cfe4dfe922, type: 3}
+    - name: "\u4F17\u5DE5\u5320"
+      content: "\u5320\u5E08\u6240\u8A00\u6781\u662F\uFF0C\u67B6\u6881\u66F4\u751A\u9020\u58A9\u4E4B\u96BE\uFF01"
+      audios:
+      - {fileID: 8300000, guid: e490e6c88a6b7194bb5ae5e5d603bbb9, type: 3}
+      - {fileID: 8300000, guid: b9ec537a7a2810f48b42150f8c565494, type: 3}
+  - infos:
+    - name: "\u8001\u8239\u5320\uFF08\u62F1\u624B\uFF09"
+      content: "\u5927\u4EBA\uFF0C\u5C0F\u4EBA\u6709\u4E00\u6CD5\uFF01\u6DA8\u6F6E\u65F6\u5C06\u77F3\u6881\u67B6\u4E8E\u591A\u8239\u4E4B\u95F4\uFF0C\u501F\u6D6E\u529B\u8FD0\u81F3\u6865\u58A9\u65C1\uFF0C\u6F6E\u843D\u5219\u77F3\u6881\u843D\u58A9\uFF01"
+      audios:
+      - {fileID: 8300000, guid: 163f0bcc233701c41914d3ae22a79a87, type: 3}
+    - name: "\u8521\u8944\uFF08\u60CA\u89C9\uFF09"
+      content: "\uFF08\u773C\u524D\u4E00\u4EAE\uFF09\u6D6E\u8FD0\u67B6\u6881\uFF01\u501F\u6C34\u4E4B\u529B\u800C\u975E\u786C\u6297\uFF0C\u4E0E\u821F\u5F62\u6865\u58A9\u4E4B\u7406\u76F8\u901A\uFF01"
+      audios:
+      - {fileID: 8300000, guid: 854a5389ff8322f4f96387f691fe6952, type: 3}
+      - {fileID: 8300000, guid: 5ec44b8a2e7b40947a43a7627cec0ed5, type: 3}
+      - {fileID: 8300000, guid: 10ec3af573e7ffb4f93f9dc7d38258ff, type: 3}
+      - {fileID: 8300000, guid: ecee8937134c03d4e90286d981609b52, type: 3}
+    - name: "\u8001\u5320\u5E08\uFF08\u8BA4\u540C\uFF09"
+      content: "\u6DA8\u6F6E\u6D6E\u6881\u3001\u6F6E\u843D\u67B6\u6881\uFF0C\u907F\u6D6A\u9669\u7701\u4EBA\u529B\uFF0C\u6B64\u6CD5\u53EF\u884C\uFF01"
+      audios:
+      - {fileID: 8300000, guid: 7574b36f91daacc4a8102cfad96b0e53, type: 3}
+      - {fileID: 8300000, guid: 59c4f5b425d132c479c07f3457027b8c, type: 3}
+      - {fileID: 8300000, guid: 8a04a83a3dce0844e95b9e31271bce3d, type: 3}
+      - {fileID: 8300000, guid: 8894489e6fe4f1845b6f80e7fcd38bee, type: 3}
+    - name: "\u8521\u8944\uFF08\u575A\u5B9A\uFF09"
+      content: "\u5373\u523B\u5907\u8239\u3001\u6D4B\u6F6E\u6C50\uFF0C\u4F9D\u6B64\u6CD5\u7B79\u5907\u67B6\u6881\uFF01"
+      audios:
+      - {fileID: 8300000, guid: 01e75ebd20c12cf4d971f9d499ef65d7, type: 3}
+      - {fileID: 8300000, guid: 8f392ff994d9f70439a9ecabecf81569, type: 3}
+  - infos:
+    - name: "\u8001\u8239\u5320"
+      content: "\u5927\u4EBA\uFF01\u77F3\u6881\u843D\u58A9\uFF0C\u6D6E\u8FD0\u67B6\u6881\u6210\u4E86\uFF01"
+      audios:
+      - {fileID: 8300000, guid: 1a2b4ed0b83be734b99784ab698b477e, type: 3}
+    - name: "\u8001\u5320\u5E08"
+      content: "\u65E9\u524D\u79CD\u4E0B\u7684\u86CE\u623F\u5DF2\u5C31\u4F4D\uFF0C\u5F85\u5176\u957F\u6210\uFF0C\u6865\u57FA\u4FBF\u7A33\u5982\u78D0\u77F3\uFF01"
+      audios:
+      - {fileID: 8300000, guid: 5263efa31f52cf6479cc0a1795c8aa43, type: 3}
+    - name: "\u8521\u8944\uFF08\u575A\u5B9A\uFF09"
+      content: "\u4F20\u4EE4\uFF0C\u7292\u8D4F\u5DE5\u5320\uFF0C\u63A5\u7EED\u67B6\u8BBE\u4F59\u4E0B\u77F3\u6881\uFF01"
+      audios:
+      - {fileID: 8300000, guid: 6b5eb1ef12bcdb34fa6b5f17280eee0b, type: 3}
+      - {fileID: 8300000, guid: c8058392ae28eee41a689208cfdacd4c, type: 3}
+  - infos:
+    - name: "\u8001\u5320\u5E08\uFF08\u8BA4\u540C\uFF09"
+      content: "\u8521\u5927\u4EBA\uFF0C\u7261\u86CE\u5DF2\u7262\u7262\u56FA\u4F4F\u6865\u58A9\uFF0C\u5927\u6F6E\u51B2\u51FB\u4E5F\u7EB9\u4E1D\u4E0D\u52A8\uFF01"
+      audios:
+      - {fileID: 8300000, guid: db3bd40c78fab3647ac6daa6da7b7f10, type: 3}
+    - name: "\u8521\u8944\uFF08\u5927\u7B11\uFF09"
+      content: "\u751A\u597D\u3002\u6B64\u6CD5\u7EC8\u6210\uFF0C\u6865\u57FA\u7A33\u56FA\uFF0C\u767E\u59D3\u518D\u65E0\u821F\u696B\u4E4B\u9669\u3002"
+      audios:
+      - {fileID: 8300000, guid: e1d7e68a13f71a3449a3cf4e4ecbe460, type: 3}
+      - {fileID: 8300000, guid: 025419fa20f1df34fa63dc2cb2320ab3, type: 3}
+      - {fileID: 8300000, guid: 8a6c83d8f63a57042b7cc48e4b8cd7d9, type: 3}
+    - name: "\u738B\u963F\u5A46"
+      content: "\u591A\u8C22\u5927\u4EBA\uFF01\u8FC7\u6C5F\u518D\u4E5F\u4E0D\u7528\u6015\u98CE\u6D6A\uFF0C\u6211\u4EEC\u7EC8\u4E8E\u80FD\u5B89\u5FC3\u8FC7\u6865\u4E86\uFF01"
+      audios:
+      - {fileID: 8300000, guid: a4ac1d63dcc688640941644604d080cf, type: 3}
+  - infos:
+    - name: "\u8521\u8944"
+      content: "\u6E21\u5B9E\u652F\u6D77\uFF0C\u53BB\u821F\u800C\u5F92\uFF0C\u6613\u5371\u800C\u5B89\uFF0C\u6C11\u83AB\u4E0D\u5229\u3002"
+      audios:
+      - {fileID: 8300000, guid: e694375637c70044abc26b5d69a8b387, type: 3}
+      - {fileID: 8300000, guid: 6884f202c6316794ebdc5a55a01dbafc, type: 3}
+      - {fileID: 8300000, guid: f7fc6b3f5bc62644f8531b02f77349ab, type: 3}
+      - {fileID: 8300000, guid: 46c2e9b3224b9f64ea993001976f1566, type: 3}
+    - name: "\u8521\u8944"
+      content: "\u6B64\u6865\u65E2\u6210\uFF0C\u5F53\u62A4\u5343\u5E74\u3002\u5F80\u540E\u5C81\u5C81\u8865\u79CD\u7261\u86CE\uFF0C\u4EE3\u4EE3\u4E13\u4EBA\u517B\u62A4\uFF0C\u4FDD\u6211\u6CC9\u5DDE\u767E\u59D3\u518D\u65E0\u821F\u696B\u4E4B\u9669\uFF0C\u957F\u5B89\u4E45\u6CBB\u3002"
+      audios:
+      - {fileID: 8300000, guid: 2c90f90d9b25c954d998de2ca72aab9a, type: 3}
+      - {fileID: 8300000, guid: d6f21a10460485e4392dbe180a538a82, type: 3}
+      - {fileID: 8300000, guid: 9a82a7fdc40eb6843a8b93e5578f962f, type: 3}
+      - {fileID: 8300000, guid: 41bf1fd13b6a0cb47ad3d400fa403843, type: 3}
+      - {fileID: 8300000, guid: bec4d2fe2805c364d90d0df8f944eba9, type: 3}
+      - {fileID: 8300000, guid: c051aa32a85717b42b82011ba9e32a58, type: 3}
+  contentIndex: 0
+  num: 0
+  ZoomOffset: {x: 0, y: 12, z: -10}
+  NormalOffset: {x: 0, y: 4.2, z: -10}
