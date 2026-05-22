@@ -2366,7 +2366,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1755168746048073412, guid: 827da9dd749b2184a8be2dbd2d77294c, type: 3}
       propertyPath: dialogInfoList.Array.data[28].infos.Array.data[0].content
-      value: "\u5982\u4ECA\u7684\u6D1B\u9633\u6865\uFF0C\u4F9D\u65E7\u9759\u9759\u6A2A\u8DE8\u5728\u6C5F\u4E0A\u3002\n\u6B63\u5982\u77F3\u7891\u6240\u8BB0\uFF0C\u5B83\u59CB\u4E8E\u5317\u5B8B\uFF0C\u7CFB\u8DBE\u4E8E\u6E0A\uFF0C\u4EE5\u79CD\u86CE\u56FA\u57FA\u7684\u53E4\u6CD5\u575A\u5B88\u5343\u5E74\u3002"
+      value: "\u5982\u4ECA\u7684\u6D1B\u9633\u6865\uFF0C\u4F9D\u65E7\u9759\u9759\u6A2A\u8DE8\u5728\u6C5F\u4E0A\u3002\n\u6B63\u5982\u77F3\u7891\u6240\u8BB0\uFF0C\u5B83\u59CB\u4E8E\u5317\u5B8B\uFF0C\u7D2F\u8DBE\u4E8E\u6E0A\uFF0C\u4EE5\u79CD\u86CE\u56FA\u57FA\u7684\u53E4\u6CD5\u575A\u5B88\u5343\u5E74\u3002"
       objectReference: {fileID: 0}
     - target: {fileID: 1755168746048073412, guid: 827da9dd749b2184a8be2dbd2d77294c, type: 3}
       propertyPath: dialogInfoList.Array.data[28].infos.Array.data[1].content
@@ -2503,7 +2503,7 @@ PrefabInstance:
     - target: {fileID: 1755168746048073412, guid: 827da9dd749b2184a8be2dbd2d77294c, type: 3}
       propertyPath: 'dialogInfoList.Array.data[28].infos.Array.data[0].audios.Array.data[0]'
       value: 
-      objectReference: {fileID: 8300000, guid: 91ff0adeaf4832f49a04489c269b0ed7, type: 3}
+      objectReference: {fileID: 8300000, guid: b69be0228efd12343ba721405a50c295, type: 3}
     - target: {fileID: 2811533788748426890, guid: 827da9dd749b2184a8be2dbd2d77294c, type: 3}
       propertyPath: GuiderUI.Array.size
       value: 12
